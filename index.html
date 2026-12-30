@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0,viewport-fit=cover">
+<meta name="description" content="Nauval: belanja rapi, hemat pasti. Elektronik, fashion, makanan, dan banyak lagi dengan harga jelas.">
+<meta name="theme-color" content="#5a4bff">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 64 64%27%3E%3Crect width=%2764%27 height=%2764%27 rx=%2716%27 fill=%27%235a4bff%27/%3E%3Ctext x=%2732%27 y=%2746%27 font-size=%2740%27 font-weight=%27800%27 text-anchor=%27middle%27 fill=%27%23d6ff3f%27 font-family=%27Arial,sans-serif%27%3En%3C/text%3E%3C/svg%3E">
+<script src="theme.js"></script>
+<title>Nauval - Belanja Rapi, Hemat Pasti</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,700;12..96,800&family=Figtree:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="header.css">
+<link rel="stylesheet" href="responsive.css">
+</head>
+<body>
+
+<header class="header">
+    <a href="index.html" class="logo">nauval<i>.</i></a>
+    <label class="search">🔍
+        <input id="searchInput" type="search" placeholder="Cari sepatu, laptop, kopi..." aria-label="Cari produk" autocomplete="off">
+    </label>
+    <a href="pesanan.html" class="header-link">Pesanan</a>
+    <a href="tentang.html" class="header-link">Tentang</a>
+    <button class="icon-btn" onclick="toggleTheme()" title="Ganti tema" aria-label="Ganti tema">◐</button>
+    <button class="icon-btn" onclick="toggleFavOnly()" title="Favorit" aria-label="Tampilkan favorit saja">♥<b id="favCount">0</b></button>
+    <button class="icon-btn" onclick="openCart()" title="Keranjang" aria-label="Buka keranjang">🛒<b id="cartCount">0</b></button>
+</header>
+
+<main>
+    <section class="hero">
+        <div class="hero-main">
+            <div class="hero-text">
+                <h1>Belanja rapi,<span>hemat pasti.</span></h1>
+                <p>Produk pilihan dengan harga yang jelas, dikirim cepat. Tinggal pilih, sisanya biar kami yang urus.</p>
+                <div class="hero-cta">
+                    <a class="btn-primary" href="#produk">Mulai belanja</a>
+                    <a class="btn-ghost" href="#produk" onclick="setSort('diskon')">Lihat diskon terbesar</a>
+                </div>
+            </div>
+            <div class="hero-photos" id="heroPhotos"></div>
+        </div>
+        <div class="hero-side">
+            <div class="flash">
+                <div><b id="flashTitle">Flash sale hari ini</b><br><small>Diskon sampai <span id="maxDisc">32</span>% habis dalam</small></div>
+                <div class="timer"><em id="tH">00</em>:<em id="tM">00</em>:<em id="tS">00</em></div>
+            </div>
+            <div class="ship-card">
+                <div class="truck">🚚</div>
+                <div><b>Gratis ongkir</b><span id="shipText">Untuk belanja minimal Rp500.000. Pakai kode NAUVAL10 untuk diskon 10%.</span></div>
+            </div>
+        </div>
+    </section>
+
+    <section class="promo" id="promoBanner" hidden>
+        <div class="promo-num" aria-hidden="true">11.11</div>
+        <div class="promo-body">
+            <h2>Mega Sale 11.11, hari ini saja</h2>
+            <p>Extra diskon <b id="promoDisc">11</b>% untuk semua produk. Gratis ongkir mulai belanja <b id="promoShip"></b>.</p>
+        </div>
+        <a class="promo-cta" href="#produk" onclick="setSort('diskon')">Belanja sekarang</a>
+    </section>
+
+    <div class="marquee-wrap"><div class="marquee"><span id="marquee"></span></div></div>
+
+    <section class="products" id="produk">
+        <div class="tools">
+            <div class="chips" id="categoryList"></div>
+            <button class="chip" id="favFilter" onclick="toggleFavOnly()">♥ Favorit</button>
+            <select id="sortSelect" aria-label="Urutkan produk">
+                <option value="terlaris">Terlaris</option>
+                <option value="termurah">Harga terendah</option>
+                <option value="termahal">Harga tertinggi</option>
+                <option value="diskon">Diskon terbesar</option>
+            </select>
+        </div>
+        <div class="section-title"><h2>Semua produk</h2><span id="resultCount"></span></div>
+        <div id="productContainer" class="product-grid"></div>
+    </section>
+</main>
+
+<footer class="footer">© 2026 Nauval · Dibuat dengan ♥ untuk belanja yang lebih rapi</footer>
+
+<script src="data.js"></script>
+<script src="utils.js"></script>
+<script src="auth.js"></script>
+<script src="cart.js"></script>
+<script src="product.js"></script>
+<script src="app.js"></script>
+<noscript><p style="text-align:center;padding:40px;font-family:sans-serif">Aktifkan JavaScript untuk menggunakan Nauval.</p></noscript>
+<script src="chatbot.js"></script>
+</body>
+</html>

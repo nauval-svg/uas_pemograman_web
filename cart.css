@@ -1,0 +1,41 @@
+.cart-page{max-width:1180px;margin:0 auto;padding:0 16px 20px}
+.cart-title{font-size:36px;margin:24px 0 16px}
+.cart-layout{display:flex;gap:20px;align-items:flex-start}
+.cart-list{flex:1;background:var(--surf);border-radius:30px;padding:10px 24px}
+.cart-list-head{display:flex;justify-content:space-between;align-items:center;padding:14px 0;border-bottom:1px solid var(--line);color:var(--mute);font-size:14px}
+.link-danger{color:var(--hot);font-size:13px;font-weight:600}
+.link-danger:hover{text-decoration:underline}
+.cart-item{display:flex;align-items:center;gap:16px;padding:18px 0;border-bottom:1px solid var(--line);animation:rise .4s both}
+.cart-item:last-child{border-bottom:0}
+.cart-item-image{flex:0 0 80px;height:80px;background:var(--tile);border-radius:16px;display:grid;place-items:center;font-size:38px;overflow:hidden}
+.cart-item-info{flex:1;min-width:0}
+.cart-item-name{font-weight:700}
+.cart-item-category{color:var(--mute);font-size:13px;margin:3px 0}
+.cart-item-price{font-weight:800}
+.cart-item-price .old-price{display:inline;margin-left:6px}
+.qty-control{display:inline-flex;align-items:center;border:1px solid var(--line);border-radius:99px;overflow:hidden;background:var(--tile)}
+.qty-control button{width:34px;height:34px;font-size:18px}
+.qty-control span{min-width:34px;text-align:center;font-weight:800}
+.cart-item-subtotal{flex:0 0 130px;text-align:right;font-weight:800;display:flex;flex-direction:column;align-items:flex-end;gap:6px}
+.cart-summary{flex:0 0 340px;background:var(--surf);border-radius:30px;padding:24px;position:sticky;top:84px}
+.cart-summary h2{font-size:22px;margin-bottom:12px}
+.ship-note{font-size:13px;font-weight:600}
+.progress{height:10px;background:var(--tile);border-radius:9px;overflow:hidden;margin:8px 0 6px}
+.progress i{display:block;height:100%;border-radius:9px;background:linear-gradient(90deg,var(--lime),var(--brand));transition:width .5s}
+.voucher{display:flex;gap:6px;margin:14px 0}
+.voucher input{flex:1;min-width:0;padding:11px 14px;border-radius:99px;border:1px dashed var(--brand);background:var(--bg);color:var(--ink);font:inherit}
+.voucher button{padding:11px 18px;border-radius:99px;background:#16161a;color:#fff;font-weight:700}
+.summary-row{display:flex;justify-content:space-between;padding:7px 0;font-size:14px}
+.summary-row.saving{color:var(--good);font-weight:600}
+.summary-row.total{border-top:1px dashed var(--line);margin-top:8px;padding-top:14px;font-size:21px;font-weight:800}
+.checkout-btn{width:100%;margin-top:16px;padding:16px;border-radius:99px;background:var(--grad);color:#fff;font-weight:800;font-size:16px;
+    box-shadow:0 12px 26px rgba(90,75,255,.4);transition:transform .2s}
+.checkout-btn:hover{transform:translateY(-3px)}
+.cart-empty{background:var(--surf);border-radius:32px;padding:76px 20px;text-align:center;margin-top:20px}
+.cart-empty-icon{font-size:84px;margin-bottom:10px;animation:float 3s ease-in-out infinite}
+.cart-empty p{color:var(--mute);line-height:1.6;margin-top:8px}
+.cart-empty a{display:inline-block;margin-top:26px;padding:13px 30px;background:var(--grad);color:#fff;border-radius:99px;font-weight:700}
+@keyframes float{50%{transform:translateY(-12px)}}
+.voucher-msg{font-size:13px;font-weight:600;margin:-6px 0 8px 4px}
+.voucher-msg.ok{color:var(--good)}
+.voucher-msg.bad{color:var(--hot)}

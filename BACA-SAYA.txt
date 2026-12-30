@@ -1,0 +1,4 @@
+Foto produk disimpan di folder ini (jpg/png/webp) dan didaftarkan di data.js pada objek "photos".
+Nomor = id produk. Contoh: const photos = { 1:"foto/smartphone_android.jpg" };
+Produk tanpa foto (atau foto gagal dimuat) tetap tampil dengan emoji.
+Catatan: smartphone_android.jpg dan helm_full_face.jpg beresolusi kecil (225px), sebaiknya diganti foto yang lebih tajam.
